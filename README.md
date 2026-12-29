@@ -1,6 +1,12 @@
 # The Eight-Step Arithmetic-Ceiling Ladder: Consecutive Algebraic-Hit Dichotomies Across Archimedean, Cyclotomic, Function-Field, Elliptic, and Curved p-Adic Worlds
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25768230.svg)](https://doi.org/10.5281/zenodo.25768230)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--2902--7856-A6CE39?logo=orcid)](https://orcid.org/0009-0003-2902-7856)
+[![Paper License: CC BY 4.0](https://img.shields.io/badge/Paper-CC%20BY%204.0-lightgrey.svg)](LICENSE-PAPER.txt)
+[![Code License: GPL v3](https://img.shields.io/badge/Code-GPLv3-blue.svg)](LICENSE)
+
 **Author:** Ethan Louderback ([ORCID: 0009-0003-2902-7856](https://orcid.org/0009-0003-2902-7856))  
+**Zenodo DOI:** [10.5281/zenodo.25768230](https://doi.org/10.5281/zenodo.25768230) ([Zenodo Record](https://zenodo.org/records/25768230))  
 **MSC (2020):** Primary 11J86, 11J93, 11S80, 14L05; Secondary 11G05, 11G09, 11R18, 14K05, 20E42, 51E24, 68V20  
 **Manuscript PDF:** [`paper/main.pdf`](paper/main.pdf)  
 **Parent Research Archive:** [`Elouderb/operator_theory` (`65939e6`)](https://github.com/Elouderb/operator_theory/tree/65939e6)
@@ -84,7 +90,9 @@ Lean 4 / Mathlib project at pinned commit `65939e6`.
   title  = {The Eight-Step Arithmetic-Ceiling Ladder: Consecutive Algebraic-Hit Dichotomies Across Archimedean, Cyclotomic, Function-Field, Elliptic, and Curved p-Adic Worlds},
   year   = {2026},
   month  = {dec},
+  publisher = {Zenodo},
+  doi    = {10.5281/zenodo.25768230},
   url    = {https://github.com/Elouderb/eight-step-arithmetic-ceiling-ladder},
-  note   = {Preprint; ORCID: 0009-0003-2902-7856}
+  note   = {Zenodo Preprint (DOI: 10.5281/zenodo.25768230); ORCID: 0009-0003-2902-7856}
 }
 ```
